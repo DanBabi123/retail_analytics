@@ -1,0 +1,51 @@
+product_id,product_name,category,subcategory,brand,price,cost,stock_quantity,reorder_level,supplier_id,weight_kg,dimensions_cm,color,material,warranty_months,created_date
+1,Wireless Bluetooth Headphones,Electronics,Audio,SoundMax,79.99,35,450,50,101,0.25,20x18x8,Black,Plastic/Metal,12,01-01-2023
+2,Smart Fitness Watch,Electronics,Wearables,FitTech,199.99,90,320,40,102,0.08,4x4x1,Silver,Aluminum,24,01-01-2023
+3,Laptop Backpack Premium,Accessories,Bags,TravelPro,49.99,20,580,60,103,0.8,45x30x15,Navy Blue,Nylon,6,01-01-2023
+4,Stainless Steel Water Bottle,Home & Kitchen,Drinkware,HydroLife,24.99,10,750,80,104,0.35,28x8x8,Silver,Stainless Steel,12,01-01-2023
+5,Yoga Mat Premium,Sports,Fitness,FlexZone,39.99,15,420,50,105,1.2,183x61x0.6,Purple,TPE,6,01-01-2023
+6,LED Desk Lamp,Home & Kitchen,Lighting,BrightHome,34.99,14,380,40,106,0.65,45x15x15,White,Plastic/Metal,12,01-01-2023
+7,Wireless Gaming Mouse,Electronics,Computer Accessories,GamePro,59.99,25,290,30,101,0.12,12x7x4,Black,Plastic,18,01-01-2023
+8,Cotton T-Shirt Classic,Clothing,Men's Apparel,StyleWear,19.99,7,1200,150,107,0.2,NA,Navy,Cotton,0,01-01-2023
+9,Running Shoes Pro,Sports,Footwear,RunFast,89.99,40,350,40,108,0.45,NA,Black/Red,Mesh/Rubber,6,01-01-2023
+10,Portable Phone Charger,Electronics,Mobile Accessories,PowerUp,29.99,12,620,70,102,0.18,14x7x2,Black,Plastic,12,01-01-2023
+11,Ceramic Coffee Mug Set,Home & Kitchen,Drinkware,HomeEssentials,24.99,9,480,50,104,0.9,12x9x9,White,Ceramic,0,01-01-2023
+12,Bluetooth Speaker Portable,Electronics,Audio,SoundMax,69.99,30,410,45,101,0.55,18x8x8,Blue,Plastic/Metal,12,01-01-2023
+13,Denim Jeans Slim Fit,Clothing,Men's Apparel,StyleWear,49.99,20,680,80,107,0.6,NA,Dark Blue,Denim,0,01-01-2023
+14,Kitchen Knife Set,Home & Kitchen,Cookware,ChefMaster,79.99,35,220,25,109,1.5,35x20x5,Silver,Stainless Steel,24,01-01-2023
+15,Wireless Keyboard,Electronics,Computer Accessories,TechType,44.99,18,340,35,101,0.45,44x13x2,Black,Plastic,12,01-01-2023
+16,Sunglasses Polarized,Accessories,Eyewear,SunShield,39.99,15,520,60,110,0.05,15x5x5,Black,Plastic/Glass,12,01-01-2023
+17,Protein Powder Vanilla,Health,Supplements,FitNutrition,34.99,14,380,40,111,1,20x15x15,White,Powder,0,01-01-2023
+18,Canvas Sneakers,Sports,Footwear,CasualStep,44.99,18,450,50,108,0.4,NA,White,Canvas/Rubber,3,01-01-2023
+19,Desk Organizer Set,Office,Supplies,WorkSpace,19.99,7,580,60,112,0.35,30x20x10,Gray,Plastic,0,01-01-2023
+20,Electric Toothbrush,Health,Personal Care,SmileBright,59.99,25,290,30,113,0.15,24x3x3,White,Plastic,24,01-01-2023
+21,Hoodie Pullover,Clothing,Men's Apparel,StyleWear,39.99,16,720,80,107,0.55,NA,Gray,Cotton/Polyester,0,01-01-2023
+22,Resistance Bands Set,Sports,Fitness,FlexZone,24.99,10,440,50,105,0.25,30x5x2,Multi,Latex,6,01-01-2023
+23,USB-C Cable 6ft,Electronics,Mobile Accessories,PowerUp,14.99,5,890,100,102,0.08,183x2x1,Black,Plastic/Metal,12,01-01-2023
+24,Cutting Board Bamboo,Home & Kitchen,Cookware,ChefMaster,29.99,12,360,40,109,1.2,38x28x2,Natural,Bamboo,0,01-01-2023
+25,Wireless Earbuds,Electronics,Audio,SoundMax,99.99,45,380,40,101,0.05,6x5x3,White,Plastic,12,01-01-2023
+26,Leather Wallet,Accessories,Wallets,LeatherCraft,34.99,14,520,60,114,0.12,11x9x2,Brown,Leather,12,01-01-2023
+27,Yoga Block Set,Sports,Fitness,FlexZone,19.99,8,340,40,105,0.45,23x15x10,Blue,EVA Foam,0,01-01-2023
+28,Laptop Stand Aluminum,Office,Accessories,WorkSpace,39.99,16,280,30,112,0.85,26x24x5,Silver,Aluminum,12,01-01-2023
+29,Face Masks Pack,Health,Personal Care,SafeGuard,12.99,4,1500,200,115,0.15,20x15x5,Blue,Non-woven,0,01-01-2023
+30,Insulated Lunch Bag,Accessories,Bags,TravelPro,24.99,10,420,50,103,0.35,25x20x15,Black,Polyester,6,01-01-2023
+31,Smart Watch Band,Electronics,Wearables,FitTech,19.99,7,680,80,102,0.03,22x2x0.5,Black,Silicone,6,01-01-2023
+32,Bathrobe Luxury,Home & Kitchen,Textiles,HomeEssentials,59.99,25,240,30,116,0.9,NA,White,Cotton,0,01-01-2023
+33,Dumbbells Set 20lb,Sports,Fitness,FlexZone,49.99,20,180,20,105,9,30x15x15,Black,Iron/Rubber,12,01-01-2023
+34,Phone Case Protective,Electronics,Mobile Accessories,PowerUp,19.99,7,920,100,102,0.08,16x8x1,Clear,Silicone,6,01-01-2023
+35,Tea Kettle Stainless,Home & Kitchen,Cookware,ChefMaster,44.99,18,260,30,109,1.1,22x22x25,Silver,Stainless Steel,24,01-01-2023
+36,Baseball Cap,Accessories,Headwear,SportStyle,16.99,6,780,90,117,0.1,NA,Black,Cotton,0,01-01-2023
+37,Notebook Journal,Office,Supplies,WorkSpace,9.99,3,1100,150,112,0.35,21x14x2,Brown,Paper/Leather,0,01-01-2023
+38,Hand Sanitizer Gel,Health,Personal Care,SafeGuard,7.99,2.5,2000,250,115,0.25,15x8x5,Clear,Gel,0,01-01-2023
+39,Wireless Charger Pad,Electronics,Mobile Accessories,PowerUp,24.99,10,540,60,102,0.12,10x10x1,Black,Plastic,12,01-01-2023
+40,Mixing Bowl Set,Home & Kitchen,Cookware,ChefMaster,34.99,14,320,35,109,1.4,30x30x15,Stainless,Stainless Steel,12,01-01-2023
+41,Ankle Socks Pack,Clothing,Men's Apparel,StyleWear,14.99,5,950,120,107,0.15,NA,White,Cotton,0,01-01-2023
+42,Jump Rope Speed,Sports,Fitness,FlexZone,14.99,6,380,40,105,0.18,275x1x1,Red,PVC/Steel,6,01-01-2023
+43,Mouse Pad Gaming,Electronics,Computer Accessories,GamePro,19.99,7,620,70,101,0.25,90x40x0.3,Black,Rubber/Cloth,0,01-01-2023
+44,Scented Candles Set,Home & Kitchen,Decor,HomeEssentials,29.99,12,440,50,116,0.8,10x10x12,Multi,Wax,0,01-01-2023
+45,Crossbody Bag,Accessories,Bags,TravelPro,44.99,18,360,40,103,0.45,25x18x8,Brown,Leather,12,01-01-2023
+46,Protein Bars Box,Health,Supplements,FitNutrition,24.99,10,580,70,111,0.6,20x15x8,Multi,Mixed,0,01-01-2023
+47,HDMI Cable 10ft,Electronics,Computer Accessories,TechType,16.99,6,720,80,101,0.15,305x2x1,Black,Plastic/Metal,12,01-01-2023
+48,Pillow Memory Foam,Home & Kitchen,Bedding,HomeEssentials,39.99,16,280,30,116,0.95,66x43x14,White,Memory Foam,12,01-01-2023
+49,Cycling Gloves,Sports,Accessories,SportStyle,19.99,8,420,50,117,0.12,NA,Black,Synthetic,6,01-01-2023
+50,Screen Protector,Electronics,Mobile Accessories,PowerUp,12.99,4,1200,150,102,0.02,15x7x0.1,Clear,Tempered Glass,0,01-01-2023

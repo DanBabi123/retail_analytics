@@ -1,0 +1,51 @@
+customer_id,first_name,last_name,email,phone,address,city,state,zip_code,country,registration_date,customer_segment
+1,John,Smith,john.smith@email.com,555-0101,123 Main St,New York,NY,10001,USA,15-01-2023,Premium
+2,Emma,Johnson,emma.j@email.com,555-0102,456 Oak Ave,Los Angeles,CA,90001,USA,18-01-2023,Standard
+3,Michael,Williams,m.williams@email.com,555-0103,789 Pine Rd,Chicago,IL,60601,USA,20-01-2023,Premium
+4,Sarah,Brown,sarah.b@email.com,555-0104,321 Elm St,Houston,TX,77001,USA,22-01-2023,Standard
+5,David,Jones,david.jones@email.com,555-0105,654 Maple Dr,Phoenix,AZ,85001,USA,25-01-2023,VIP
+6,Lisa,Garcia,lisa.garcia@email.com,555-0106,987 Cedar Ln,Philadelphia,PA,19019,USA,01-02-2023,Standard
+7,James,Martinez,james.m@email.com,555-0107,147 Birch Ct,San Antonio,TX,78201,USA,03-02-2023,Premium
+8,Jennifer,Rodriguez,jen.rod@email.com,555-0108,258 Spruce Way,San Diego,CA,92101,USA,05-02-2023,VIP
+9,Robert,Hernandez,robert.h@email.com,555-0109,369 Willow Pl,Dallas,TX,75201,USA,08-02-2023,Standard
+10,Mary,Lopez,mary.lopez@email.com,555-0110,741 Ash Blvd,San Jose,CA,95101,USA,10-02-2023,Premium
+11,William,Gonzalez,will.g@email.com,555-0111,852 Poplar St,Austin,TX,78701,USA,12-02-2023,Standard
+12,Patricia,Wilson,pat.wilson@email.com,555-0112,963 Hickory Ave,Jacksonville,FL,32099,USA,15-02-2023,VIP
+13,Richard,Anderson,rich.a@email.com,555-0113,159 Walnut Rd,Fort Worth,TX,76101,USA,18-02-2023,Premium
+14,Linda,Thomas,linda.t@email.com,555-0114,357 Chestnut Dr,Columbus,OH,43085,USA,20-02-2023,Standard
+15,Charles,Taylor,charles.taylor@email.com,555-0115,486 Sycamore Ln,Charlotte,NC,28201,USA,22-02-2023,Premium
+16,Barbara,Moore,barb.moore@email.com,555-0116,753 Magnolia Ct,San Francisco,CA,94102,USA,25-02-2023,VIP
+17,Joseph,Jackson,joe.jackson@email.com,555-0117,951 Dogwood Way,Indianapolis,IN,46201,USA,01-03-2023,Standard
+18,Susan,Martin,susan.m@email.com,555-0118,147 Redwood Pl,Seattle,WA,98101,USA,03-03-2023,Premium
+19,Thomas,Lee,thomas.lee@email.com,555-0119,258 Fir Blvd,Denver,CO,80201,USA,05-03-2023,Standard
+20,Jessica,Perez,jessica.p@email.com,555-0120,369 Hemlock St,Washington,DC,20001,USA,08-03-2023,VIP
+21,Christopher,White,chris.white@email.com,555-0121,741 Beech Ave,Boston,MA,2101,USA,10-03-2023,Premium
+22,Karen,Harris,karen.h@email.com,555-0122,852 Cypress Rd,Nashville,TN,37201,USA,12-03-2023,Standard
+23,Daniel,Sanchez,dan.sanchez@email.com,555-0123,963 Palm Dr,El Paso,TX,79901,USA,15-03-2023,Premium
+24,Nancy,Clark,nancy.clark@email.com,555-0124,159 Juniper Ln,Detroit,MI,48201,USA,18-03-2023,Standard
+25,Matthew,Ramirez,matt.r@email.com,555-0125,357 Laurel Ct,Memphis,TN,38101,USA,20-03-2023,VIP
+26,Betty,Lewis,betty.lewis@email.com,555-0126,486 Alder Way,Portland,OR,97201,USA,22-03-2023,Premium
+27,Donald,Robinson,don.robinson@email.com,555-0127,753 Cottonwood Pl,Oklahoma City,OK,73101,USA,25-03-2023,Standard
+28,Dorothy,Walker,dorothy.w@email.com,555-0128,951 Mesquite Blvd,Las Vegas,NV,89101,USA,01-04-2023,Premium
+29,Paul,Young,paul.young@email.com,555-0129,147 Sequoia St,Louisville,KY,40201,USA,03-04-2023,Standard
+30,Sandra,Allen,sandra.allen@email.com,555-0130,258 Acacia Ave,Baltimore,MD,21201,USA,05-04-2023,VIP
+31,Mark,King,mark.king@email.com,555-0131,369 Bamboo Rd,Milwaukee,WI,53201,USA,08-04-2023,Premium
+32,Ashley,Wright,ashley.w@email.com,555-0132,741 Eucalyptus Dr,Albuquerque,NM,87101,USA,10-04-2023,Standard
+33,Steven,Scott,steven.scott@email.com,555-0133,852 Mahogany Ln,Tucson,AZ,85701,USA,12-04-2023,Premium
+34,Kimberly,Torres,kim.torres@email.com,555-0134,963 Teak Ct,Fresno,CA,93701,USA,15-04-2023,Standard
+35,Andrew,Nguyen,andrew.n@email.com,555-0135,159 Rosewood Way,Sacramento,CA,95814,USA,18-04-2023,VIP
+36,Donna,Hill,donna.hill@email.com,555-0136,357 Ebony Pl,Long Beach,CA,90801,USA,20-04-2023,Premium
+37,Joshua,Flores,josh.flores@email.com,555-0137,486 Ironwood Blvd,Kansas City,MO,64101,USA,22-04-2023,Standard
+38,Michelle,Green,michelle.g@email.com,555-0138,753 Sandalwood St,Mesa,AZ,85201,USA,25-04-2023,Premium
+39,Kevin,Adams,kevin.adams@email.com,555-0139,951 Cedarwood Ave,Virginia Beach,VA,23450,USA,01-05-2023,Standard
+40,Carol,Nelson,carol.nelson@email.com,555-0140,147 Pinewood Rd,Atlanta,GA,30301,USA,03-05-2023,VIP
+41,Brian,Baker,brian.baker@email.com,555-0141,258 Oakwood Dr,Colorado Springs,CO,80901,USA,05-05-2023,Premium
+42,Amanda,Hall,amanda.hall@email.com,555-0142,369 Maplewood Ln,Raleigh,NC,27601,USA,08-05-2023,Standard
+43,George,Rivera,george.r@email.com,555-0143,741 Elmwood Ct,Omaha,NE,68101,USA,10-05-2023,Premium
+44,Melissa,Campbell,melissa.c@email.com,555-0144,852 Ashwood Way,Miami,FL,33101,USA,12-05-2023,Standard
+45,Jeff,Mitchell,jeff.mitchell@email.com,555-0145,963 Birchwood Pl,Oakland,CA,94601,USA,15-05-2023,VIP
+46,Deborah,Roberts,deb.roberts@email.com,555-0146,159 Willowwood Blvd,Minneapolis,MN,55401,USA,18-05-2023,Premium
+47,Edward,Carter,ed.carter@email.com,555-0147,357 Hickorywood St,Tulsa,OK,74101,USA,20-05-2023,Standard
+48,Stephanie,Phillips,steph.p@email.com,555-0148,486 Walnutwood Ave,Cleveland,OH,44101,USA,22-05-2023,Premium
+49,Ronald,Evans,ron.evans@email.com,555-0149,753 Chestnutwood Rd,Wichita,KS,67201,USA,25-05-2023,Standard
+50,Laura,Turner,laura.turner@email.com,555-0150,951 Sycamorewood Dr,Arlington,TX,76010,USA,01-06-2023,VIP
